@@ -1,0 +1,156 @@
+{
+  "string": [
+    {
+      "name": "index_tab_home",
+      "value": "首页"
+    },
+    {
+      "name": "index_tab_discovery",
+      "value": "漫游"
+    },
+    {
+      "name": "index_tab_note",
+      "value": "笔记"
+    },
+    {
+      "name": "index_tab_profile",
+      "value": "我的"
+    },
+    {
+      "name": "home_title",
+      "value": "首页推荐"
+    },
+    {
+      "name": "home_welcome",
+      "value": "欢迎回来！"
+    },
+    {
+      "name": "profile_title",
+      "value": "个人中心"
+    },
+    {
+      "name": "profile_tab_playlist",
+      "value": "我的歌单"
+    },
+    {
+      "name": "profile_tab_note",
+      "value": "笔记"
+    },
+    {
+      "name": "profile_tab_info",
+      "value": "个人信息"
+    },
+    {
+      "name": "search_music_playlist_user",
+      "value": "音乐、歌单、用户搜索"
+    },
+    {
+      "name": "loading_text",
+      "value": "加载中..."
+    },
+    {
+      "name": "no_banner_content",
+      "value": "暂无歌曲"
+    },
+    {
+      "name": "recommend_playlist_title",
+      "value": "推荐歌单"
+    },
+    {
+      "name": "no_recommend_playlist",
+      "value": "暂无歌单"
+    },
+    {
+      "name": "hot_songs_title",
+      "value": "热门歌曲"
+    },
+    {
+      "name": "no_hot_songs",
+      "value": "empty"
+    },
+    {
+      "name": "latest_releases_title",
+      "value": "最新发布"
+    },
+    {
+      "name": "no_latest_releases",
+      "value": "暂无歌单"
+    },
+    {
+      "name": "recommendation",
+      "value": "推荐"
+    },
+    {
+      "name": "my",
+      "value": "我的"
+    },
+    {
+      "name": "latest",
+      "value": "最近"
+    },
+    {
+      "name": "local",
+      "value": "本地"
+    },
+    {
+      "name": "theme",
+      "value": "主题"
+    },
+    {
+      "name": "mysonglists",
+      "value": "我的歌单"
+    },
+    {
+      "name": "notes",
+      "value": "笔记"
+    },
+    {
+      "name": "myfavorites",
+      "value": "我的喜欢"
+    },
+    {
+      "name": "changeLanguage",
+      "value": "中英文切换"
+    },
+    {
+      "name": "chinese",
+      "value": "中文"
+    },
+    {
+      "name": "english",
+      "value": "英文"
+    },
+    {
+      "name": "back",
+      "value": "返回"
+    },
+    {
+      "name": "messageNotification",
+      "value": "消息通知"
+    },
+    {
+      "name": "audioSettings",
+      "value": "音频设置"
+    },
+    {
+      "name": "aboutApp",
+      "value": "关于应用"
+    },
+    {
+      "name": "helpAndFeedback",
+      "value": "帮助反馈"
+    },
+    {
+      "name": "languageSwitch",
+      "value": "中英文切换"
+    },
+    {
+      "name": "logout",
+      "value": "退出登录"
+    },
+    {
+      "name": "shougequ",
+      "value": "首歌曲"
+    }
+  ]
+}

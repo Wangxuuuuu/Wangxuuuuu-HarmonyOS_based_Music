@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "storeFile": "D:/mykey.p12",
+          "storePassword": "00000018AF62EA7088FEFC0455FA7B89CEED43A23A5F6FF4398650558A84892DE80021D2191B6C04",
+          "keyAlias": "mykey",
+          "keyPassword": "000000181FAF8C3E642C2A7F5AF36ECBDD2A58C1DA9C7A55C942E0DAD72302A348BA36631F2772F4",
+          "signAlg": "SHA256withECDSA",
+          "profile": "D:/myProfileRelease.p7b",
+          "certpath": "D:/biubiuMusic.cer"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "5.1.1(19)",
+        "compatibleSdkVersion": "5.0.2(14)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

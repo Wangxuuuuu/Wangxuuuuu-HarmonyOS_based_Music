@@ -1,0 +1,153 @@
+{
+  "string": [
+    {
+      "name": "index_tab_home",
+      "value": "home"
+    },
+    {
+      "name": "index_tab_discovery",
+      "value": "Discovery"
+    },
+    {
+      "name": "index_tab_note",
+      "value": "Note"
+    },
+    {
+      "name": "index_tab_profile",
+      "value": "Profile"
+    },
+    {
+      "name": "home_title",
+      "value": "Home Recommendation"
+    },
+    {
+      "name": "home_welcome",
+      "value": "Welcome back!"
+    },
+    {
+      "name": "profile_title",
+      "value": "Profile Center"
+    },
+    {
+      "name": "profile_tab_playlist",
+      "value": "My Playlist"
+    },
+    {
+      "name": "profile_tab_note",
+      "value": "Note"
+    },
+    {
+      "name": "profile_tab_info",
+      "value": "Profile Info"
+    },
+    {
+      "name": "search_music_playlist_user",
+      "value": "Music, Playlist, User Search"
+    },
+    {
+      "name": "loading_text",
+      "value": "Loading..."
+    },
+    {
+      "name": "no_banner_content",
+      "value": "empty"
+    },
+    {
+      "name": "recommend_playlist_title",
+      "value": "Recommended playlists"
+    },
+    {
+      "name": "no_recommend_playlist",
+      "value": "empty"
+    },
+    {
+      "name": "hot_songs_title",
+       "value": "Hot Songs"
+    },
+    {
+      "name": "latest_releases_title",
+       "value": "Latest Releases"
+    },
+    {
+      "name": "no_latest_releases",
+       "value": "empty"
+    },
+    {
+      "name": "recommendation",
+      "value": "Recommendation"
+    },
+    {
+      "name": "my",
+      "value": "My"
+    },
+    {
+      "name": "latest",
+       "value": "Latest"
+    },
+    {
+      "name": "local",
+       "value": "Local"
+    },
+    {
+      "name": "theme",
+       "value": "Theme"
+    },
+    {
+      "name": "mysonglists",
+       "value": "My Playlist "
+    },
+    {
+      "name": "notes",
+      "value": "Notes"
+    },
+    {
+      "name": "myfavorites",
+      "value": "My Favorites"
+    },
+    {
+      "name": "changeLanguage",
+       "value": "Change Language"
+    },
+    {
+      "name": "chinese",
+      "value": "Chinese"
+    },
+    {
+      "name": "english",
+      "value": "English"
+    },
+    {
+      "name": "back",
+       "value": "Back"
+    },
+    {
+      "name": "messageNotification",
+       "value": "Message Notification"
+     },
+     {
+       "name": "audioSettings",
+       "value": "Audio Settings"
+    },
+    {
+      "name": "aboutApp",
+       "value": "About App"
+    },
+    {
+      "name": "helpAndFeedback",
+      "value": "Help & Feedback"
+    },
+    {
+      "name": "languageSwitch",
+      "value": "Language Switch"
+    },
+    {
+      "name": "logout",
+      "value": "Logout"
+    },
+    {
+      "name": "shougequ",
+      "value": "songs"
+    }
+
+      ]
+}
