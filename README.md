@@ -1,0 +1,2 @@
+# Wangxuuuuu-HarmonyOS_based_Music
+大二下暑假期末实习实训，基于鸿蒙与AI智能助手的音乐App的设计与开发
